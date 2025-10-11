@@ -4,6 +4,17 @@ export default {
     content: ['./index.html', './src/**/*.{ts,tsx}'],
     theme: {
     	extend: {
+            keyframes: {
+                gradient: {
+                    'to': { 'background-position': '200%' }
+                }
+            },
+            animation: {
+                'gradient': 'gradient 4s linear infinite'
+            },
+            backgroundImage: {
+                'radial-gradient': 'radial-gradient(circle at center, rgba(255,255,255,0.18), transparent 40%)'
+            },
     		borderRadius: {
     			lg: 'var(--radius)',
     			md: 'calc(var(--radius) - 2px)',
