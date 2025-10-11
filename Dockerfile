@@ -1,22 +1,24 @@
-# Base image Node.js
-FROM node:22-bullseye
+# Use Node.js LTS version as the base image
+FROM node:20-bullseye-slim
 
+# Set working directory
 WORKDIR /app
 
-# Copy package.json
+# Copy package files
 COPY package*.json ./
 
 # Install dependencies
-RUN rm -f package-lock.json && npm install
+# Clean install for production
+RUN npm clean-install
 
-# Copy semua source code
+# Copy project files
 COPY . .
 
-# Build project (wajib untuk preview)
+# Build the project
 RUN npm run build
 
-# Expose port (custom 8080)
+# Expose port 8080
 EXPOSE 8080
 
-# Jalankan vite preview
-CMD ["sh", "-c", "npm run preview -- --host 0.0.0.0 --port 8080"]
+# Start the preview server
+CMD ["npm", "run", "preview", "--", "--host", "0.0.0.0", "--port", "8080"]
