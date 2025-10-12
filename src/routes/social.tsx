@@ -7,7 +7,7 @@ const Social = () => {
     return (
         <Layout>
             <div className="relative min-h-screen w-full overflow-hidden">
-                <div className="relative md:absolute w-full h-[30vh] md:h-full md:w-[50%] -right-[15%] md:right-0 md:top-0 flex items-center justify-center">
+                <div className="relative md:absolute w-full h-[30vh] md:h-full md:w-[50%] -right-[15%] md:right-0 md:top-0 flex items-center justify-center z-99">
                     <LazySpline
                         className="w-full h-full scale-75 sm:scale-90 md:scale-100 transform -translate-x-[10%] md:translate-x-0 z-99"
                         scene="https://prod.spline.design/o8qkbqocD2BsEBDR/scene.splinecode"
@@ -43,7 +43,7 @@ const Social = () => {
                             variants={fadeIn}
                             className="text-lg md:text-xl tracking-[0.05em] max-w-[35rem] text-gray-500 text-center md:text-left"
                         >
-                            Find me on various social media platforms where I share my journey, projects, and connect with fellow developers. Let's grow together!
+                            Temukan saya di berbagai platform media sosial tempat saya berbagi perjalanan, proyek, dan terhubung dengan sesama pengembang. Mari bertumbuh bersama!
                         </motion.p>
 
                         <motion.div
