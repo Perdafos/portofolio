@@ -25,6 +25,41 @@ const projects = [
 ];
 
 const Project = () => {
+  const projectCards = projects.map((project, index) => (
+    <motion.div
+      key={project.title}
+      variants={fadeIn}
+      custom={index}
+      className="w-full p-6 border border-[#2a2a2a] rounded-xl hover:border-[#7f42a7] transition-colors duration-300 will-change-transform"
+      initial="hidden"
+      whileInView="visible"
+      viewport={{ once: true, margin: "-100px" }}
+    >
+      <h3 className="text-2xl font-semibold mb-2">{project.title}</h3>
+      <p className="text-gray-500 mb-4">{project.description}</p>
+      <div className="flex flex-wrap gap-2 mb-4">
+        {project.tags.map(tag => (
+          <span
+            key={tag}
+            className="px-3 py-1 text-sm bg-[#1a1a1a] rounded-full text-[#7f42a7]"
+          >
+            {tag}
+          </span>
+        ))}
+      </div>
+      <motion.a
+        whileHover={{ scale: 1.02 }}
+        whileTap={{ scale: 0.98 }}
+        href={project.link}
+        target="_blank"
+        rel="noopener noreferrer"
+        className="inline-block text-white no-underline border border-[#2a2a2a] px-4 py-2 rounded-full text-sm font-semibold tracking-[0.1em] transition-colors duration-200 hover:bg-[#1a1a1a]"
+      >
+        View Project &gt;
+      </motion.a>
+    </motion.div>
+  ));
+
   return (
     <Layout>
       <div className="relative min-h-screen w-full overflow-hidden">
@@ -32,6 +67,7 @@ const Project = () => {
           <LazySpline
             className="w-full h-full scale-75 sm:scale-90 md:scale-100 transform -translate-x-[10%] md:translate-x-0"
             scene="https://prod.spline.design/9vMdaU1iMlkfWnBv/scene.splinecode"
+            fallbackImage="/model-fallback.png"
           />
         </div>
 
@@ -68,37 +104,7 @@ const Project = () => {
             </motion.p>
 
             <div className="w-full space-y-6">
-              {projects.map((project, index) => (
-                <motion.div
-                  key={project.title}
-                  variants={fadeIn}
-                  custom={index}
-                  className="w-full p-6 border border-[#2a2a2a] rounded-xl hover:border-[#7f42a7] transition-colors duration-300"
-                >
-                  <h3 className="text-2xl font-semibold mb-2">{project.title}</h3>
-                  <p className="text-gray-500 mb-4">{project.description}</p>
-                  <div className="flex flex-wrap gap-2 mb-4">
-                    {project.tags.map(tag => (
-                      <span
-                        key={tag}
-                        className="px-3 py-1 text-sm bg-[#1a1a1a] rounded-full text-[#7f42a7]"
-                      >
-                        {tag}
-                      </span>
-                    ))}
-                  </div>
-                  <motion.a
-                    whileHover={{ scale: 1.02 }}
-                    whileTap={{ scale: 0.98 }}
-                    href={project.link}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-block text-white no-underline border border-[#2a2a2a] px-4 py-2 rounded-full text-sm font-semibold tracking-[0.1em] transition-colors duration-200 hover:bg-[#1a1a1a]"
-                  >
-                    View Project &gt;
-                  </motion.a>
-                </motion.div>
-              ))}
+              {projectCards}
             </div>
           </div>
         </motion.main>
