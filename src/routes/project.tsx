@@ -6,22 +6,22 @@ import { fadeIn, staggerContainer, slideIn, scaleIn } from '../lib/animations';
 const projects = [
   {
     title: "Project 1",
-    description: "A modern web application built with React and TypeScript.",
-    tags: ["React", "TypeScript", "Tailwind"],
-    link: "https://github.com/yourusername/project1"
+    description: "Website untuk mempermudah mencari tempat PKL bagi siswa.",
+    tags: ["Laravel", "Bootstrap"],
+    link: "https://pkl.senvada.id"
   },
   {
     title: "Project 2",
-    description: "Full-stack application using Next.js and PostgreSQL.",
-    tags: ["Next.js", "PostgreSQL", "Prisma"],
-    link: "https://github.com/yourusername/project2"
+    description: "Website tempat membeli rumah di Bintaro",
+    tags: ["Laravel", "Tailwind"],
+    link: "https://bintaroliving.com"
   },
   {
-    title: "Project 3",
-    description: "Mobile-first responsive design with modern animations.",
-    tags: ["React", "Framer Motion", "SCSS"],
-    link: "https://github.com/yourusername/project3"
-  }
+    title: "Project 3 [On Going]",
+    description: "Website jual beli barang koperasi sekolah",
+    tags: ["React","Typescript", "Tailwind"],
+    link: "https://scholair.my.id"
+  },
 ];
 
 const Project = () => {
