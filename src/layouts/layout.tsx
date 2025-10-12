@@ -33,11 +33,16 @@ const Layout = ({ children }: LayoutProps) => {
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[40%] h-[40%] bg-violet-500/10 blur-[120px] animate-morph-3 will-change-transform" />
       </div>
 
-      <img
-        className="absolute inset-0 w-full h-full object-cover opacity-35 pointer-events-none -z-20"
-        src="/gradient.png"
-        alt="background gradient"
-      />
+      <picture>
+        <source srcSet="/gradient.webp" type="image/webp" />
+        <img
+          className="absolute inset-0 w-full h-full object-cover opacity-35 pointer-events-none -z-20"
+          src="/gradient.png"
+          alt="background gradient"
+          loading="eager"
+          decoding="async"
+        />
+      </picture>
       <div
         className="absolute top-[10%] -right-20 w-[40rem] h-[40rem] bg-radial-gradient filter blur-[80px] -rotate-20 -z-10"
         aria-hidden="true"

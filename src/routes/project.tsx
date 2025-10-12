@@ -1,10 +1,10 @@
 import Layout from "@/layouts/layout";
-import Spline from "@splinetool/react-spline";
+import LazySpline from "../components/LazySpline";
 
 const Project = () => {
     return (
         <Layout>
-        <Spline scene="https://prod.spline.design/9vMdaU1iMlkfWnBv/scene.splinecode" />
+        <LazySpline scene="https://prod.spline.design/9vMdaU1iMlkfWnBv/scene.splinecode" />
         </Layout>
     );
 }
