@@ -150,7 +150,7 @@ const Layout = ({ children }: LayoutProps) => {
                 <ul className="space-y-2">
                   <li><Link to="/privacy" className="text-gray-400 hover:text-[#ff4c60]">Privacy Policy</Link></li>
                   <li><Link to="/terms" className="text-gray-400 hover:text-[#ff4c60]">Terms of Use</Link></li>
-                  <li><Link to="/articles" className="text-gray-400 hover:text-[#ff4c60]">Articles</Link></li>
+                  <li><Link to="/" className="text-gray-400 hover:text-[#ff4c60]">Articles</Link></li>
                 </ul>
               </div>
             </div>
