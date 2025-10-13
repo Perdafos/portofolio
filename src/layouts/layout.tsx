@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import { useState, useEffect } from 'react';
+import { Github, Instagram, Linkedin } from 'lucide-react';
 
 interface LayoutProps {
   children: React.ReactNode;
@@ -113,6 +114,67 @@ const Layout = ({ children }: LayoutProps) => {
         <div className="pt-24">
           {children}
         </div>
+
+        <footer className="mt-32 pb-8">
+          <div className="max-w-7xl mx-auto">
+            <div className="grid grid-cols-1 md:grid-cols-4 gap-8 mb-12">
+              <div>
+                <h2 className="text-2xl font-bold mb-4">Dafa Ghaitsa</h2>
+                <p className="text-gray-400 mb-4">
+                  Programmer passionate about creating innovative web solutions and building scalable applications with modern technologies.
+                </p>
+              </div>
+              
+              <div>
+                <h3 className="text-xl font-semibold mb-4">Resources</h3>
+                <ul className="space-y-2">
+                  <li><Link to="/" className="text-gray-400 hover:text-[#ff4c60]">Home</Link></li>
+                  <li><Link to="/about" className="text-gray-400 hover:text-[#ff4c60]">About</Link></li>
+                  <li><Link to="/project" className="text-gray-400 hover:text-[#ff4c60]">Project</Link></li>
+                  <li><Link to="/contact" className="text-gray-400 hover:text-[#ff4c60]">Contact</Link></li>
+                </ul>
+              </div>
+
+              <div>
+                <h3 className="text-xl font-semibold mb-4">Connect</h3>
+                <ul className="space-y-2">
+                  <li><a href="https://github.com/Perdafos" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-[#ff4c60]">GitHub</a></li>
+                  <li><a href="https://linkedin.com/in/dafa-ghaitsa-yogatama" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-[#ff4c60]">LinkedIn</a></li>
+                  <li><a href="https://instagram.com/dafa.tsx" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-[#ff4c60]">Instagram</a></li>
+                  <li><a href="https://tiktok.com/@perdafos" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-[#ff4c60]">Resume</a></li>
+                </ul>
+              </div>
+
+              <div>
+                <h3 className="text-xl font-semibold mb-4">Legal</h3>
+                <ul className="space-y-2">
+                  <li><Link to="/privacy" className="text-gray-400 hover:text-[#ff4c60]">Privacy Policy</Link></li>
+                  <li><Link to="/terms" className="text-gray-400 hover:text-[#ff4c60]">Terms of Use</Link></li>
+                  <li><Link to="/articles" className="text-gray-400 hover:text-[#ff4c60]">Articles</Link></li>
+                </ul>
+              </div>
+            </div>
+
+            <div className="border-t border-gray-800 pt-8">
+              <div className="flex flex-col md:flex-row justify-between items-center gap-4">
+                <div className="text-gray-400">
+                  © {new Date().getFullYear()} Ahmad Dafa Ghaisa. All rights reserved.
+                </div>
+                <div className="flex gap-4">
+                  <a href="https://linkedin.com/in/dafa-ghaitsa-yogatama" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-[#ff4c60]" aria-label="LinkedIn">
+                    <Linkedin className="w-6 h-6" />
+                  </a>
+                  <a href="https://github.com/Perdafos" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-[#ff4c60]" aria-label="GitHub">
+                    <Github className="w-6 h-6" />
+                  </a>
+                  <a href="https://instagram.com/dafa.tsx" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-[#ff4c60]" aria-label="Instagram">
+                    <Instagram className="w-6 h-6" />
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </footer>
       </div>
     </div>
   );
