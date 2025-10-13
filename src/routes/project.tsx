@@ -63,7 +63,7 @@ const Project = () => {
   return (
     <Layout>
       <div className="relative min-h-screen w-full overflow-hidden">
-        <div className="relative md:absolute w-full h-[30vh] md:h-full md:w-[50%] -right-[15%] md:right-0 md:top-0 flex items-center justify-center">
+        <div className="relative md:absolute w-full h-[30vh] md:h-full md:w-[50%] -right-[15%] md:right-0 md:top-0 flex items-center justify-center z-10">
           <LazySpline
             className="w-full h-full scale-75 sm:scale-90 md:scale-100 transform -translate-x-[10%] md:translate-x-0"
             scene="https://prod.spline.design/9vMdaU1iMlkfWnBv/scene.splinecode"
@@ -75,7 +75,7 @@ const Project = () => {
           initial="hidden"
           animate="visible"
           variants={staggerContainer}
-          className="relative w-full px-4 py-8 md:py-0 md:px-0 md:min-h-screen md:flex md:flex-col md:justify-center"
+          className="relative w-full px-4 py-8 md:py-0 md:px-0 md:min-h-screen md:flex md:flex-col md:justify-center z-1"
         >
           <div className="max-w-[40rem] mx-auto md:ml-[10%] md:mr-0 flex flex-col items-center md:items-start">
             <motion.div
