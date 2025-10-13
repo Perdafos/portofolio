@@ -2,6 +2,7 @@ import { createRoot } from 'react-dom/client'
 import { BrowserRouter, Route, Routes } from 'react-router-dom'
 import { Suspense, lazy } from 'react'
 import './styles/globals.css'
+import Privacy from './routes/privacy'
 
 const Index = lazy(() => import('./routes/Index'))
 const About = lazy(() => import('./routes/about'))
@@ -20,6 +21,7 @@ createRoot(document.getElementById('root')!).render(
         <Route path='/about' element={<About />} />
         <Route path='/project' element={<Project />} />
         <Route path='/social' element={<Social />} />
+        <Route path='/privacy' element={<Privacy />} />
       </Routes>
     </Suspense>
   </BrowserRouter>
