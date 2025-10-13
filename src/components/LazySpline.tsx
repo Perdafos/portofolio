@@ -1,5 +1,4 @@
 import { lazy, Suspense, useState } from 'react';
-import { useIsMobile } from '../hooks/useIsMobile';
 
 const SplineComponent = lazy(() => import('@splinetool/react-spline'));
 
@@ -10,21 +9,20 @@ interface LazySplineProps {
 }
 
 const LazySpline = ({ scene, className = '', fallbackImage }: LazySplineProps) => {
-    const isMobile = useIsMobile();
     const [isLoading, setIsLoading] = useState(true);
     const [hasError, setHasError] = useState(false);
 
-    // If on mobile and there's a fallback image, use it instead of the 3D model
-    if (isMobile && fallbackImage) {
-        return (
-            <img 
-                src={fallbackImage} 
-                alt="3D Scene" 
-                className={className}
-                loading="lazy"
-            />
-        );
-    }
+    // Uncomment this if you want to use fallback image on mobile
+    // if (isMobile && fallbackImage) {
+    //     return (
+    //         <img 
+    //             src={fallbackImage} 
+    //             alt="3D Scene" 
+    //             className={className}
+    //             loading="lazy"
+    //         />
+    //     );
+    // }
 
     return (
         <div className={className}>
