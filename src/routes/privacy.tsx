@@ -72,8 +72,8 @@ const Privacy = () => {
                             If you have any questions about this Privacy Policy, please contact us at:
                         </p>
                         <div className="bg-gray-100 dark:bg-gray-800 p-4 rounded-lg">
-                            <p>Email: your.email@domain.com</p>
-                            <p>Website: www.yourwebsite.com</p>
+                            <p>Email: yogatamadafa9@gmail.com</p>
+                            <p>Website: www.dafa.scholair.my.id</p>
                         </div>
                     </section>
 
