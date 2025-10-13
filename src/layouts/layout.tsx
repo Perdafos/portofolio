@@ -158,7 +158,7 @@ const Layout = ({ children }: LayoutProps) => {
             <div className="border-t border-gray-800 pt-8">
               <div className="flex flex-col md:flex-row justify-between items-center gap-4">
                 <div className="text-gray-400">
-                  © {new Date().getFullYear()} Ahmad Dafa Ghaisa. All rights reserved.
+                  © {new Date().getFullYear()}Dafa Ghaitsa. All rights reserved.
                 </div>
                 <div className="flex gap-4">
                   <a href="https://linkedin.com/in/dafa-ghaitsa-yogatama" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-[#ff4c60]" aria-label="LinkedIn">
