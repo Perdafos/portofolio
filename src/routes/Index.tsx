@@ -9,9 +9,9 @@ const Index = () => {
     <Layout>
       <div className="relative min-h-screen w-full overflow-hidden">
 
-        <div className="relative md:absolute w-full h-[30vh] md:h-full md:w-[50%] -right-[23%] md:right-0 md:top-0 flex items-center justify-center">
+        <div className="relative md:absolute w-full h-[30vh] md:h-full md:w-[50%] -right-[27%] md:right-0 md:top-0 flex items-center justify-center">
           <LazySpline
-            className="w-full h-full scale-75 sm:scale-90 md:scale-100 transform -translate-x-[10%] md:translate-x-0"
+            className="w-full h-full scale-1 sm:scale-90 md:scale-100 transform -translate-x-[10%] md:translate-x-0"
             scene="https://prod.spline.design/Efh5rj1rGdbHSR3b/scene.splinecode"
           />
         </div>
